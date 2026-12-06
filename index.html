@@ -4,166 +4,154 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- titre de la page -->
-  <title>portfolio</title>
-  <!-- Icone de l'onglet -->
+  <title>Portfolio - Animirus</title>
   <link rel="shortcut icon" href="./download.png" />
+  
+  <!-- J'ai corrigé le nom du fichier CSS ici -->
+  <link rel="stylesheet" href="slyle.css"> 
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
-
 </head>
 
 <body>
-  <nav>
-    <h1>Portfolio-Animirus</h1>
-    
-    <!-- UL = Unordered List -->
-    <ul>
-      <li>
-        <a href="#acceuil">Acceuil</a>
-      </li>
-      <li>
-        <a href="#a propos">A propos</a>
-      </li>
-      <li>
-        <a href="#travail">Travail</a>
-      </li>
-      <li><a href="#cv">CV</a>
-      </li>
-      <li>
-        <a href="#formulaire">Formilaire</a>
-      </li>
-      <li>
-        <a href="#contact">Contact</a>
-      </li>
 
-    </ul>
-  </nav>
+  <!-- HEADER (Menu fixe) -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Portfolio-Animirus</div>
+      <ul class="nav_items" id="nav_links">
+        <!-- J'ai enlevé les espaces dans les href -->
+        <li><a href="#acceuil">Acceuil</a></li>
+        <li><a href="#apropos">A propos</a></li>
+        <li><a href="#travail">Travail</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#formulaire">Formulaire</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-  
-    <section id="a propos">
-      <h2>A propos</h2>
-      <h6>Développeur front-end</h6>
-      
+    <!-- SECTION ACCUEIL -->
+    <section class="acceuil" id="acceuil">
+      <h1>Bienvenue sur mon <span>Portfolio</span></h1>
       <p>
-        "Passionné de l'informatique depuis la classe de 5 ème, j'ai consacré certains journée à regarder des vidéos sur
-        les réseaux sociaux sans motivation de pratique et mon cœur, ma détermination mon poussée à agir en classe de 3
-        ème. Motivé à l'idée d'avoir mon premier ordinateur, je ne pouvais qu'etudier au péril de ma vie pour obtenir ce
-        que je voulais, et dieu à faire grâce le diplôme du premier cycle à été validé.
-        Comme promis, j'ai eu mon tout premier outil de travail.
-        En classe de seconde , ma motivation ne cessait d'augmenter, j'enchainais les tutos d'apprentissage, de
-        conseils, de gens qui ont réussi dans ce qu'il voulait faire et un jour en me baladant sur les réseaux j'ai
-        entendu parler de cette Institut de formation qui formait les jeunes pour atteindre les objectifs dans le monde
-        de la tech, je me suis dit, pourquoi ne pas essayer d'atteindre mon objectif comme les autres c'est dans cette
-        idée que je me suis lancé dans la formation, et cette Institut de Formation dont je vous parle est gomycode.
-        Et en classe de première, j'ai pu être inscrit à cette Institut pour y suivre les cours et depuis, j'suis
-        heureux à l'idée d'avoir appris codé dans plusieurs langues informatique et peu à peu la j'atteindrai mon rêve.
+        Je suis un développeur front-end passionné par la création d'expériences web
+        interactives et esthétiques. Mon objectif est de transformer des idées en réalité numérique, en utilisant les
+        dernières technologies et tendances du développement web.
       </p>
-
+      <a href="#contact" class="btn btn-primary">Me contacter</a>
     </section>
-    <section id="travail">
+
+    <!-- SECTION A PROPOS -->
+    <section class="apropos" id="apropos">
+      <h2>A propos</h2>
+      <h3>Développeur front-end</h3>
+      <div class="card">
+        <p>
+          "Passionné de l'informatique depuis la classe de 5ème, j'ai consacré certaines journées à regarder des vidéos sur
+          les réseaux sociaux sans motivation de pratique et mon cœur, ma détermination m'ont poussé à agir en classe de 3ème. 
+          Motivé à l'idée d'avoir mon premier ordinateur, je ne pouvais qu'étudier au péril de ma vie pour obtenir ce
+          que je voulais, et Dieu a fait grâce, le diplôme du premier cycle a été validé.
+          Comme promis, j'ai eu mon tout premier outil de travail.
+          En classe de seconde, ma motivation ne cessait d'augmenter, j'enchaînais les tutos d'apprentissage, de
+          conseils, de gens qui ont réussi dans ce qu'ils voulaient faire. Un jour en me baladant sur les réseaux j'ai
+          entendu parler de cet Institut de formation qui formait les jeunes pour atteindre les objectifs dans le monde
+          de la tech. Je me suis dit, pourquoi ne pas essayer d'atteindre mon objectif comme les autres ? C'est dans cette
+          idée que je me suis lancé dans la formation, et cet Institut de Formation dont je vous parle est GOMYCODE.
+          Et en classe de première, j'ai pu être inscrit à cet Institut pour y suivre les cours et depuis, je suis
+          heureux à l'idée d'avoir appris à coder dans plusieurs langages informatiques et peu à peu j'atteindrai mon rêve."
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION TRAVAIL -->
+    <section class="travail" id="travail">
       <h2>Travail</h2>
-      <div >
-        <ol>
+      <div class="card">
+        <ul>
           <li>Développeur-web </li>
-          <li>Technicien reseau</li>
+          <li>Technicien réseau</li>
           <li>Livreur</li>
-        </ol>
+        </ul>
       </div>
     </section>
-    <section id="cv">
+
+    <!-- SECTION CV -->
+    <section class="cv" id="cv">
       <h2>Mon CV</h2>
-      <ol>
-        <p><strong>Néant</strong></p>
-      </ol>
-    </section>
-  </main>
-   <br>
-    <section>
-      <img src="./1.png" height="200" alt="image-section" />
-      <!-- L'ALT de l'image est pour l'accessibilité -->
-      <br>
-
-      <div>
-        <table border="4" cellpadding="10" cellspacing="4" style="text-align: center">
-          <!-- thead est pour l'entete du tableau -->
-          <thead>
-            <tr>
-              <th>Nom</th>
-              <th>Prenom</th>
-              <th>Age</th>
-            </tr>
-          </thead>
-          <!-- tbody est pour les case du tableau-->
-          <tbody>
-            <tr>
-              <td>Case 1</td>
-              <td>Case 2</td>
-              <td>Case 3</td>
-
-            </tr>
-            <tr>
-              <td>Case 4</td>
-              <td>case 5</td>
-              <td>case 6</td>
-            </tr>
-
-
-          </tbody>
-        </table>
-      </div>
-      <div>
-        <h5><span>&#8594;</span> liens de réference en HTML</h5>
-        <!-- _blank permet de créer un nouvel ongler -->
-        <a href="https://htmlcheatsheet.com" target="_blank">HTML Cheat Sheet</a>
-      </div>
-      <div>
-        <h6><span>&#128190;</span> Vidéos</h6>
-        <a href="https://pixabay.com/" target="_blank">Video libre de droit</a>
-        <br>
-        <video src="./video.mp4" height="300" autoplay muted loop></video>
-        <br>
-        <audio controls>
-          <source src="musique.mp3" type="audio/mpeg">
-        </audio>
+      <div class="card">
+        <p><strong>Néant</strong> (En cours de création)</p>
       </div>
     </section>
-    <section id="formulaire">
-      <h2>formulaires</h2>
-      <form action="">
-        <!-- "for" et "id" permettent de lier le label à l'input -->
-        <label for="nom">Nom</label>
-        <input type="text" id="nom" placeholder="Entrez votre nom" />
-        <br>
-         <label for="prenom">Prénom</label>
-        <input type="text" id="prénom" placeholder="Entrez votre prénom" />
 
+    <!-- SECTION LOISIRS / IMAGES -->
+    <section class="image-section">
+      <h2>Mes loisirs</h2>
+      <div class="media-container">
+        <div class="media-item">
+          <video src="manga.mp4" autoplay muted loop></video>
+        </div>
+        <div class="media-item">
+          <img src="manga 1.png" alt="Image de Manga">
+        </div>
+        <div class="media-item">
+          <video src="./video.mp4" autoplay muted loop></video>
+        </div>
+      </div>
+      
+      <div class="audio-container">
+        <audio controls><source src="./Dramatic.mp3" type="audio/mpeg"></audio>
+      </div>
 
-        <br />
+      <div class="links-container">
+        <div class="link-card">
+          <h4><i class="ri-arrow-right-line"></i> Mes liens de référence en HTML</h4>
+          <a href="https://htmlcheatsheet.com" target="_blank">HTML Cheat Sheet</a>
+        </div>
+        <div class="link-card">
+          <h4><i class="ri-hard-drive-2-line"></i> Vidéos</h4>
+          <a href="https://pixabay.com/" target="_blank">Vidéos libres de droit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION FORMULAIRE -->
+    <section class="formulaire" id="formulaire">
+      <h2>Formulaire</h2>
+      <form action="" class="card form-card">
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" placeholder="Entrez votre nom" />
+        </div>
         
+        <div class="form-group">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" placeholder="Entrez votre prénom"/>
+        </div>
+        
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" value="16" />
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password">
+        </div>
 
-        <label for="age">Age</label>
-        <input type="number" id="age" value="16" />
-        <br>
-        <label for="password">Password</label>
-        <input type="password" id="password">
-        <br>
+        <div class="form-group">
+          <label for="gender">Genre</label>
+          <select id="gender">
+            <option selected="selected" value="Homme">Homme</option>
+            <option value="Femme">Femme</option>
+            <option value="Woubi">Woubi</option>
+            <option value="lélé">Lélé</option>
+            <option value="inféminin">Inféminin</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
 
-
-        <br />
-
-        <!-- Input de type select -->
-        <label for="gender">Genre</label>
-        <select id="gender">
-          <option selected="selected" value="Homme">Homme</option>
-          <option value="Femme">Femme</option>
-          <option value="Woubi">Woubi</option>
-          <option value="lélé">Lélé</option>
-          <option value="inféminin">Inféminin</option>
-          <option value="autre">Autre</option>
-        </select>
-
-        <!-- Input de type radio -->
-        <div>
+        <div class="form-group radio-group">
           <input type="radio" name="type" id="Adulte" checked />
           <label for="Adulte">Adulte</label>
 
@@ -172,47 +160,42 @@
 
           <input type="radio" name="type" id="Enfant" />
           <label for="Enfant">Enfant</label>
-          <input type="radio" name="type" >
         </div>
-        
+    
+        <div class="form-group checkbox-group">
+          <input type="checkbox" name="" id="cgv" />
+          <label for="cgv">Accepter les conditions</label>
+        </div>
 
-        <br />
-
-        <!-- Input de type checkbox -->
-        <input type="checkbox" name="" id="cgv" />
-        <label for="cgv">Accepter les conditions</label>
-
-        <br />
-
-        <!-- Input de type submit permet de valider -->
-        <input type="submit" value="validez le formulaire" />
+        <input type="submit" value="Validez le formulaire" class="btn btn-primary" />
       </form>
-      <br>
-      <button class="btn btn1">Connectez-vous</button>
-      <button class="btn btn2">Inscrivez-vous</button>
-    </section>
-    <br>
-    <section id="contact">
-      <h2>Contactez-Nous</h2>
-      <textarea placeholder="Message..." cols="20" rows="5"></textarea>
-      <br>
-      <button class="btn btn2">Envoyez</button>
-
       
+      <div class="btn-container">
+        <button class="btn btn1">Connectez-vous</button>
+        <button class="btn btn2">Inscrivez-vous</button>
+      </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section class="contact" id="contact">
+      <h2>Contactez-Nous</h2>
+      <div class="card">
+        <textarea placeholder="Votre message..." cols="30" rows="5"></textarea>
+        <br>
+        <button class="btn btn2">Envoyez</button>
+      </div>
     </section>
 
   </main>
 
-  
+  <!-- FOOTER -->
   <footer>
-    <p>copyright &copy; animirus. Vous etes les bienvenus.</p>
-                <ul class="footer_socials">
-                    <li><a href="#"><i class="ri-facebook-fill"></i></a></li>
-                    <li><a href="#"><i class="ri-twitter-fill"></i></a></li>
-                    <li><a href="#"><i class="ri-google-fill"></i></a></li>
-                </ul>
-    
+    <p>copyright &copy; Animirus. Vous êtes les bienvenus.</p>
+    <ul class="footer_socials">
+      <li><a href="#"><i class="ri-facebook-fill"></i></a></li>
+      <li><a href="#"><i class="ri-twitter-fill"></i></a></li>
+      <li><a href="#"><i class="ri-google-fill"></i></a></li>
+    </ul>
   </footer>
 </body>
-
 </html>
